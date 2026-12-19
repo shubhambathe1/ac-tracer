@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+*.patch
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
